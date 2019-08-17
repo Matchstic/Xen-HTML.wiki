@@ -1,7 +1,7 @@
 [Introduction](https://github.com/Matchstic/Xen-HTML/wiki)
 
 Creating Widgets:
-1. ~[Structure](https://github.com/Matchstic/Xen-HTML/wiki)~
+1. [Structure](https://github.com/Matchstic/Xen-HTML/wiki/Widget-Structure)
 2. [Metadata](https://github.com/Matchstic/Xen-HTML/wiki/Widget-Metadata)
 3. ~[Native Interface](https://github.com/Matchstic/Xen-HTML/wiki)~
 4. ~[JavaScript Events](https://github.com/Matchstic/Xen-HTML/wiki)~
