@@ -49,6 +49,8 @@ Configures whether the widget can scroll vertically when in use, such as how a t
 <true/> 
 ```
 
+Example widget that provides this metadata: [download](https://incendo.ws/documentation/xenhtml/downloads/WidgetInfoPlistExampleWidget.zip)
+
 ## Options.plist
 
 This file allows for specifying a preference pane for your widget in a declarative style. It defines a list of settings items, each with their own type (number, string, etc) and global JavaScript variable name they then map onto.
@@ -151,6 +153,8 @@ This provides the list of available options the user can pick from when using th
 ```
 
 For each line in the dictionary provided to this key, the `<key>` is what is displayed to the user in Settings, and the following line is the variable in your code it corresponds to.
+
+Example `Options.plist`: [download](https://incendo.ws/documentation/xenhtml/downloads/Options.plist.zip)
 
 ## config.js
 
