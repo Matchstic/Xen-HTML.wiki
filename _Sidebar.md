@@ -1,4 +1,4 @@
-[Introduction](https://github.com/Matchstic/Xen-HTML/wiki/Introduction)
+[Introduction](https://github.com/Matchstic/Xen-HTML/wiki)
 
 Creating Widgets:
 1. ~[Structure](https://github.com/Matchstic/Xen-HTML/wiki)~
