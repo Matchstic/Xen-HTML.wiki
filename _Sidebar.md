@@ -1,4 +1,5 @@
 [Introduction](https://github.com/Matchstic/Xen-HTML/wiki)
+[Applying Widgets](https://github.com/Matchstic/Xen-HTML/wiki/Applying-Widgets)
 
 Creating Widgets:
 1. [Structure](https://github.com/Matchstic/Xen-HTML/wiki/Widget-Structure)
