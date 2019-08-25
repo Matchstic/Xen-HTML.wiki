@@ -13,6 +13,8 @@ To configure locations (1), (2) and (3), use the provided Settings menu, found b
 
 You can set multiple widgets per location, and drag+drop them around to suit you. You can also change settings for each widget.
 
+To configure (4), press and hold any application icon until it starts wiggling. Then, tap 'Add Widget' above the dock to choose a widget.
+
 ### Installing Widgets
 
-Widgets can found in Cydia/Sileo/Zebra.
+Widgets can found in Cydia/Sileo/Zebra. For additional repositories, go to Settings > Xen HTML > More Widgets.
