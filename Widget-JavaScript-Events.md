@@ -10,11 +10,11 @@ The widget has loaded, and is now running.
 
 2. ~`window.onpause()`~
 
-The widget will be paused for battery management. This event is not yet implemented.
+The widget will be paused, because it is no longer visible to the user. This event is not yet implemented.
 
 3. `window.onresume()`
 
-The widget has been resumed for battery management.
+The widget has been resumed, and is now visible to the user.
 
 4. `window.onunload()`
 
