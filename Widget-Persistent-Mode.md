@@ -1,3 +1,3 @@
-By default, any widget that is ran on the user's Lockscreen is applied using Persistent Mode. This keeps the widget in-memory whilst the user has unlocked the device, but in a suspended state.
+Users can opt to run Lockscreen widgets in a Persistent Mode. This keeps the widget in-memory whilst the user has unlocked the device, but in a suspended (paused) state.
 
 This then means your widget will only be loaded once, which may cause issue with any updates that are requested when your code first runs. To handle this, it is advisable to make use of the provided [JavaScript events](https://github.com/Matchstic/Xen-HTML/wiki/Widget-JavaScript-Events) when the widget becomes visible to the user.
