@@ -1,4 +1,4 @@
-Widgets can provide optional metadata to Xen HTML, which then enables rich content when users are selecting widgets or changing settings.
+Xen HTML supports legacy metadata for widgets, such as Options.plist.
 
 ## WidgetInfo.plist
 
